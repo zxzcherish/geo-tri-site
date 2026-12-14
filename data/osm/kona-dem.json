@@ -1,0 +1,14 @@
+{
+ "detail": {
+  "url": "data/osm/kona-dem-z15.png",
+  "z": 15,
+  "x0": 2178,
+  "y0": 14550
+ },
+ "backdrop": {
+  "url": "data/osm/kona-dem-z11.png",
+  "z": 11,
+  "x0": 135,
+  "y0": 909
+ }
+}
